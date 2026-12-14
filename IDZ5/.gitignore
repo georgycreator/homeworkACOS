@@ -1,0 +1,36 @@
+# Build outputs
+/build/
+/build-asan/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Runtime logs and temporary files
+/logs/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+core
+core.*
+
+# Windows download metadata (Zone.Identifier ADS exports)
+*.Zone.Identifier
+*#Uf03aZone.Identifier
+
+# Compiled objects and libraries
+*.o
+*.a
+*.so
+*.pyc
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
